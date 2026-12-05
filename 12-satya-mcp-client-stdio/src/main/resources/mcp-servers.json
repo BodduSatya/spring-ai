@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "satya": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "/Users/satya/Projects/satya-spring-ai-course/10-satya-mcp-server-stdio/target/10-satya-mcp-server-stdio.jar"
+      ]
+    }
+  }
+}
