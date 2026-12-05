@@ -14,4 +14,5 @@ This is a complete course to master [Spring AI](https://spring.io/projects/sprin
 10. [Model Context Protocol (MCP)]
 
 
-
+### MCP servers
+https://github.com/modelcontextprotocol/servers
